@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3f6f7;
+  --foreground: #102a2a;
 }
 
 @theme inline {
@@ -12,15 +12,292 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+.dashboard-theme {
+  color-scheme: dark;
+}
+
+.dashboard-theme .text-xs {
+  font-size: 0.8125rem;
+  line-height: 1.3rem;
+}
+
+.dashboard-theme .text-sm {
+  font-size: 0.9375rem;
+  line-height: 1.5rem;
+}
+
+.dashboard-theme .text-\[10px\] {
+  font-size: 0.7rem;
+  line-height: 1rem;
+}
+
+.dashboard-theme section.rounded-2xl,
+.dashboard-theme article.rounded-2xl {
+  border-color: #34354b;
+  background-color: #151624;
+  box-shadow:
+    0 8px 24px -22px rgb(0 0 0 / 85%),
+    inset 0 1px 0 rgb(255 255 255 / 2%);
+}
+
+.dashboard-theme section.rounded-2xl,
+.dashboard-theme article.rounded-2xl,
+.dashboard-theme header.sticky {
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.dashboard-theme article.rounded-2xl:hover,
+.dashboard-theme section.rounded-2xl:hover {
+  border-color: #4a4b64;
+  box-shadow:
+    0 12px 30px -22px rgb(0 0 0 / 95%),
+    inset 0 1px 0 rgb(255 255 255 / 3%);
+}
+
+.dashboard-theme button.rounded-2xl {
+  background-color: #151624;
+  box-shadow:
+    0 8px 24px -22px rgb(0 0 0 / 85%),
+    inset 0 1px 0 rgb(255 255 255 / 2%);
+}
+
+.dashboard-theme .bg-white {
+  background-color: #171827;
+}
+
+.dashboard-theme .bg-slate-50 {
+  background-color: #141522;
+}
+
+.dashboard-theme .bg-slate-100 {
+  background-color: #202132;
+}
+
+.dashboard-theme .bg-teal-50,
+.dashboard-theme .bg-blue-50 {
+  background-color: rgb(52 211 153 / 10%);
+}
+
+.dashboard-theme .bg-teal-100,
+.dashboard-theme .bg-blue-100 {
+  background-color: rgb(52 211 153 / 15%);
+}
+
+.dashboard-theme .bg-blue-900 {
+  background-color: #35d69a;
+}
+
+.dashboard-theme .bg-blue-900.text-white {
+  color: #11121f;
+}
+
+.dashboard-theme .bg-blue-800 {
+  background-color: #59c7e8;
+}
+
+.dashboard-theme .bg-blue-900 {
+  background-image: linear-gradient(90deg, #43d5a5, #32be91);
+}
+
+.dashboard-theme .bg-sky-400 {
+  background-color: #f0cb63;
+}
+
+.dashboard-theme .bg-amber-50 {
+  background-color: rgb(240 203 99 / 10%);
+}
+
+.dashboard-theme .bg-emerald-50 {
+  background-color: rgb(52 211 153 / 10%);
+}
+
+.dashboard-theme .bg-red-50 {
+  background-color: rgb(248 113 113 / 10%);
+}
+
+.dashboard-theme .border-slate-100,
+.dashboard-theme .border-slate-200,
+.dashboard-theme .border-slate-200\/80,
+.dashboard-theme .border-slate-300 {
+  border-color: #303144;
+}
+
+.dashboard-theme .border-teal-100,
+.dashboard-theme .border-blue-200,
+.dashboard-theme .border-blue-800,
+.dashboard-theme .border-blue-900 {
+  border-color: rgb(52 211 153 / 35%);
+}
+
+.dashboard-theme .border-amber-200,
+.dashboard-theme .border-amber-300 {
+  border-color: rgb(240 203 99 / 35%);
+}
+
+.dashboard-theme .border-red-200 {
+  border-color: rgb(248 113 113 / 35%);
+}
+
+.dashboard-theme .text-slate-900,
+.dashboard-theme .text-slate-800,
+.dashboard-theme .text-slate-950 {
+  color: #f2f1fa;
+}
+
+.dashboard-theme .text-slate-700 {
+  color: #d6d5e4;
+}
+
+.dashboard-theme .text-slate-600 {
+  color: #b2b1c6;
+}
+
+.dashboard-theme .text-slate-500,
+.dashboard-theme .text-slate-400 {
+  color: #8989a2;
+}
+
+.dashboard-theme .text-teal-900,
+.dashboard-theme .text-teal-800,
+.dashboard-theme .text-blue-900,
+.dashboard-theme .text-blue-800 {
+  color: #63e6b2;
+}
+
+.dashboard-theme .text-amber-950,
+.dashboard-theme .text-amber-900,
+.dashboard-theme .text-amber-800 {
+  color: #f1d57e;
+}
+
+.dashboard-theme .text-emerald-700 {
+  color: #63e6b2;
+}
+
+.dashboard-theme .text-red-800,
+.dashboard-theme .text-red-700 {
+  color: #ff9a9a;
+}
+
+.dashboard-theme .hover\:bg-slate-50:hover,
+.dashboard-theme .hover\:bg-slate-100:hover,
+.dashboard-theme .hover\:bg-blue-50:hover {
+  background-color: #25263a;
+}
+
+.dashboard-theme .hover\:bg-blue-950:hover,
+.dashboard-theme .hover\:bg-blue-900:hover {
+  background-color: #49e1a8;
+}
+
+.dashboard-theme input,
+.dashboard-theme select {
+  color-scheme: dark;
+  color: #f2f1fa;
+}
+
+.dashboard-theme input,
+.dashboard-theme select {
+  border-color: #38394f;
+  background-color: #151624;
+}
+
+.dashboard-theme input:hover,
+.dashboard-theme select:hover {
+  border-color: #51526b;
+}
+
+.dashboard-theme input:focus,
+.dashboard-theme select:focus {
+  border-color: #48d9a8;
+  box-shadow: 0 0 0 3px rgb(72 217 168 / 12%);
+}
+
+.dashboard-theme input::placeholder {
+  color: #77778f;
+}
+
+.dashboard-theme option {
+  background: #171827;
+  color: #f2f1fa;
+}
+
+.dashboard-theme table tbody tr:hover {
+  background: rgb(255 255 255 / 3%);
+}
+
+.dashboard-theme :focus-visible {
+  outline-color: #58e3b0;
+}
+
+.login-theme {
+  color-scheme: dark;
+}
+
+.login-theme > section {
+  border-color: #303144;
+  background-color: #121320;
+  box-shadow: 0 32px 100px -40px rgb(0 0 0 / 80%);
+}
+
+.login-theme aside {
+  background-image: linear-gradient(145deg, #1b1c31, #10111d);
+}
+
+.login-theme .text-slate-950,
+.login-theme .text-slate-900,
+.login-theme .text-slate-800,
+.login-theme .text-slate-700 {
+  color: #f2f1fa;
+}
+
+.login-theme .text-slate-600,
+.login-theme .text-slate-500,
+.login-theme .text-slate-400 {
+  color: #a4a4b9;
+}
+
+.login-theme .border-slate-100,
+.login-theme .border-slate-200,
+.login-theme .border-slate-300 {
+  border-color: #303144;
+}
+
+.login-theme .bg-slate-50,
+.login-theme .bg-white {
+  background-color: #171827;
+}
+
+.login-theme input {
+  color-scheme: dark;
+  border-color: #34354b;
+  background-color: #171827;
+  color: #f2f1fa;
+}
+
+.login-theme input::placeholder {
+  color: #77778f;
+}
+
+.login-theme form button[type="submit"] {
+  background-color: #35d69a;
+  color: #11121f;
+}
+
+.login-theme form button[type="submit"]:hover {
+  background-color: #59e7b0;
+}
+
+.login-theme form button[type="button"]:hover {
+  background-color: rgb(255 255 255 / 5%);
+  color: #fff;
 }
